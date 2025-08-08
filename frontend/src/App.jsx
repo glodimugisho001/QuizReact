@@ -1,7 +1,7 @@
 import Simple from './components/Simple'
 import Difficult from './components/Difficult'
 import {Routes, Route, Link, useLocation} from 'react-router-dom'
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 export default function App() {
   const location = useLocation()
